@@ -1,1 +1,2 @@
-# Welcome to the **Brain Damage!!!** wiki!!!
+# Welcome to the Brain Damage wiki!!!
+* Created by ItsDrCat
