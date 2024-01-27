@@ -5,4 +5,13 @@ Crates are funny loot boxes that can only be found from **trading with the vidac
 
 Crates have a variety of drops in several categories: Legendary, Epic, and Rare.
 ### LEGENDARY DROPS:
+* Bloodlust (Enchanted Netherite Sword)
+* Netherite Ingot
+* Enchanted Golden Apple
+* Silence Armor Trim
+* Pretty Rare TBH (Enchanted Stick)
+
+### EPIC DROPS:
+* 
+### RARE DROPS:
 * 
