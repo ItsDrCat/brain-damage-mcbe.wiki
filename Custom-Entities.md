@@ -17,3 +17,4 @@ Unlike villagers, vidachie3rd does not have a specific currency they use for tra
 * 5-12 Diamonds + 1 Chest = 1 Crate
 
 ## Behavior
+vidachie3rd is a very carefree entity that spawns on the surface and in caves in areas with 8+ light level. vidachie3rds like looking at and following players, cats, wolfs, bees **wardens**, and other mobs.
