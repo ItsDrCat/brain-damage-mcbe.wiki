@@ -12,6 +12,16 @@ Crates have a variety of drops in several categories: Legendary, Epic, and Rare.
 * Pretty Rare TBH (Enchanted Stick)
 
 ### EPIC DROPS:
-* 
+* Netherite Sword
+* Hero (Enchanted Diamond Sword)
+* Gold Block
+* Diamond Block
+
 ### RARE DROPS:
-* 
+* Diamond Pickaxe
+* Diamond Sword
+* Diamond Hoe
+* Diamond Axe
+* Diamond Shovel
+* Golden Apple
+* Spyglass
