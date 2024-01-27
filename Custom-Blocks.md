@@ -36,4 +36,4 @@ There is also a small chance that you can get a _full chest's worth of loot_ fro
 * End City Treasure
 * Desert Pyramid
 * Village Armorer
-(The Rarity for Loot Tables is placed above Legendary)
+(The rarity for Loot Tables is placed above Legendary)
