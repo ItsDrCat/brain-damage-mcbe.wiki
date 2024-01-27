@@ -1,7 +1,7 @@
 ## Crates ##
 Crates are funny loot boxes that can only be found from **trading with the vidachie3rd player**.
 
-![Close up of crates with RTX](https://i.ibb.co/ZSDjRLC/Minecraft-1-27-2024-12-31-19-PM.png)
+![Close up of crates with RTX](https://github.com/ItsDrCat/brain-damage-mcbe/blob/main/images/Minecraft%201_27_2024%2012_31_19%20PM.png?raw=true)
 
 Crates have a variety of drops in several categories: Legendary, Epic, and Rare.
 ### LEGENDARY DROPS:
