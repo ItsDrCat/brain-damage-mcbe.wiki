@@ -15,3 +15,5 @@ Unlike villagers, vidachie3rd does not have a specific currency they use for tra
 
 ### Level 3
 * 5-12 Diamonds + 1 Chest = 1 Crate
+
+## Behavior
