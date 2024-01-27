@@ -19,4 +19,6 @@ Unlike villagers, vidachie3rd does not have a specific currency they use for tra
 ## Behavior
 vidachie3rd is a very carefree entity that spawns on the surface and in caves in areas with 8+ light level. vidachie3rds like looking at and following players, cats, wolfs, bees **wardens**, and other mobs.
 
-vidachie3rd is also able to spawn in with various "early-game" items around the iron - wood range. vidachie3rd will also become hostile towards various hostile mobs and attack them, yet they are still oblivious to creepers who will also try to attack them.
+vidachie3rd is also able to spawn in with various "early-game" items around the iron - wood range. vidachie3rd will also become hostile towards various hostile mobs and golems and attack them, yet they are still oblivious to creepers who will also try to attack them.
+
+vidachie3rd will also follow any player that is holding gunpowder, tnt, diamonds, or a spyglass.
