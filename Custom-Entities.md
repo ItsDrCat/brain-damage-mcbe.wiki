@@ -5,4 +5,4 @@ vidachie3rd is a naturally spawning humanoid mob that attacks various mobs and o
 ## Trading
 Unlike villagers, vidachie3rd does not have a specific currency they use for trades and will instead deal with various items that they might find interesting.
 # Level 1
-* 1 Flint and Steel = 4 TNT **or** 10 Gunpowder
+* 1 Flint and Steel = 4 TNT *or* 10 Gunpowder
