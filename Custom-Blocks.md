@@ -1,4 +1,4 @@
-## Crates ##
+## Crates 
 Crates are funny loot boxes that can only be found from **trading with the vidachie3rd player**.
 
 ![Close up of crates with RTX](https://github.com/ItsDrCat/brain-damage-mcbe/blob/main/images/Minecraft%201_27_2024%2012_31_19%20PM.png?raw=true)
