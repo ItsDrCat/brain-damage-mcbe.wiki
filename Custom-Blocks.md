@@ -26,6 +26,8 @@ Crates have a variety of drops in several categories: Legendary, Epic, and Rare.
 * Golden Apple
 * Spyglass
 
+
+
 There is also a small chance that you can get a _full chest's worth of loot_ from one of several different loot tables.
 ### Possible Loot Tables
 * Bastion Treasure
